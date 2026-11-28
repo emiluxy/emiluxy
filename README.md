@@ -39,19 +39,3 @@ I believe in keeping things simple, learning continuously, and building with pur
 
 ---
 
-### GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true&theme=transparent" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&hide_border=true&theme=transparent" height="150" />
-</p>
-
----
-
-<p align="center">
-  <i>"Create something worth remembering."</i>
-</p>
-
-<p align="center">
-  Made with curiosity ♡
-</p>
