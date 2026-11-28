@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/Status-Exploring%20%26%20Creating-white?style=flat-square" />
   <img src="https://img.shields.io/badge/Focus-Technology-black?style=flat-square" />
 </p>
-<a href="https://github.com/shubhamgtm"> <img src="https://komarev.com/ghpvc/?username=shubhamgtm&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" /> </a> <a href="https://github.com/shubhamgtm?tab=followers"> <img src="https://img.shields.io/github/followers/shubhamgtm?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=58A6FF" alt="Followers" /> </a> <a href="https://github.com/shubhamgtm?tab=repositories"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fshubhamgtm&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=BC8CFF" alt="Public repositories" /> </a> </div> <br/>
+<center><a href="https://github.com/emiluxy"> <img src="https://komarev.com/ghpvc/?username=emiluxy&label=PROFILE+VIEWS&color=7C3AED&style=for-the-badge" alt="Profile views" /> </a> <a href="https://github.com/emiluxy?tab=followers"> <img src="https://img.shields.io/github/followers/emiluxy?label=FOLLOWERS&style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=58A6FF" alt="Followers" /> </a> <a href="https://github.com/emiluxy?tab=repositories"> <img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Femiluxy&query=%24.public_repos&label=REPOSITORIES&style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117&color=BC8CFF" alt="Public repositories" /> </a> </div> <br/></center>
 ---
 
 ### About
